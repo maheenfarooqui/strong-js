@@ -8,3 +8,17 @@ for (let i = 0; i < numbers.length; i++) {
   }
 }
 console.log(evenNumber);
+
+// Array mein se sabse bara number find karo.
+
+const number = [10, 5, 20, 8, 20, 15, 3];
+
+// const bigNUm = Math.max(...number);
+// console.log(bigNUm);
+let bigNum = number[0];
+for (let i = 0; i < number.length; i++) {
+  if (bigNum < number[i]) {
+    bigNum = number[i];
+  }
+}
+console.log(bigNum);
