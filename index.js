@@ -1,15 +1,15 @@
-// Array mein se sirf even numbers nikal kar ek new array banao.
-const numbers = [12, 5, 8, 21, 3, 16, 7];
+//1 Array mein se sirf even numbers nikal kar ek new array banao.
+const numb = [12, 5, 8, 21, 3, 16, 7];
 // const iseven = numbers.filter((n => n%2 === 0));
 let evenNumber = [];
-for (let i = 0; i < numbers.length; i++) {
-  if (numbers[i] % 2 === 0) {
-    evenNumber.push(numbers[i]);
+for (let i = 0; i < numb.length; i++) {
+  if (numb[i] % 2 === 0) {
+    evenNumber.push(numb[i]);
   }
 }
 console.log(evenNumber);
 
-// Array mein se sabse bara number find karo.
+//2 Array mein se sabse bara number find karo.
 
 const number = [10, 5, 20, 8, 20, 15, 3];
 
@@ -22,3 +22,14 @@ for (let i = 0; i < number.length; i++) {
   }
 }
 console.log(bigNum);
+
+//3 Array mein se sabse chota number find karo.
+const numbers = [4, 7, 2, 7, 9, 4, 9, 1];
+let num = numbers[0];
+
+for (let i = 0; i < numbers.length; i++) {
+  if (num > numbers[i]) {
+    num = numbers[i];
+  }
+}
+console.log(num);
