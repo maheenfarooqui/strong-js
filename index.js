@@ -2,7 +2,7 @@
 const numbers = [12, 5, 8, 21, 3, 16, 7];
 // const iseven = numbers.filter((n => n%2 === 0));
 let evenNumber = [];
-for (var i = 0; i < numbers.length; i++) {
+for (let i = 0; i < numbers.length; i++) {
   if (numbers[i] % 2 === 0) {
     evenNumber.push(numbers[i]);
   }
