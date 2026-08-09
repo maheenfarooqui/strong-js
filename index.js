@@ -33,3 +33,18 @@ for (let i = 0; i < numbers.length; i++) {
   }
 }
 console.log(num);
+
+// Array ka second largest number find karo.
+
+const numbe = [10, 8, 25, 40, 15, 40, 7];
+
+let onebigNum = numbe[0];
+let seconbigNum = numbe[0];
+
+for (let i = 0; i < numbe.length; i++) {
+  if (onebigNum < numbe[i]) {
+    seconbigNum = onebigNum;
+    onebigNum = numbe[i];
+  }
+}
+console.log(seconbigNum);
