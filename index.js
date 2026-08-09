@@ -48,3 +48,12 @@ for (let i = 0; i < numbe.length; i++) {
   }
 }
 console.log(seconbigNum);
+
+// console.log(a);
+// var a = 10;
+// console.log(a);
+
+// let a = 10;
+console.log(a);
+
+const a = 10;
